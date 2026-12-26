@@ -1,0 +1,25 @@
+{
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "collections": [
+    "https://cc0-sounds.exi.software/collection/kenney_interfacesounds/",
+    "https://cc0-sounds.exi.software/collection/bb%20-%20Keyboard%20Sounds%20%28Mar%202021%29/",
+    "https://cc0-sounds.exi.software/collection/Micro%20Pack%20-%20Organic%20Wooshes/",
+    "https://cc0-sounds.exi.software/collection/bb%20-%20Smol%20Mechanisms%20%28May%202021%29/"
+  ],
+  "files": {
+    "tap.ogg": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/main/public/sounds/kenney_interfacesounds/Audio/click_001.ogg",
+    "accent.ogg": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/main/public/sounds/kenney_interfacesounds/Audio/select_002.ogg",
+    "pop.ogg": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/main/public/sounds/kenney_interfacesounds/Audio/drop_002.ogg",
+    "switch.ogg": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/main/public/sounds/kenney_interfacesounds/Audio/toggle_001.ogg",
+    "complete.ogg": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/main/public/sounds/kenney_interfacesounds/Audio/confirmation_001.ogg",
+    "choose.ogg": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/main/public/sounds/kenney_interfacesounds/Audio/drop_003.ogg",
+    "button.wav": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/main/public/sounds/bb%20-%20Smol%20Mechanisms%20(May%202021)/Click%20Button%203.wav",
+    "swipe.wav": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/main/public/sounds/Micro%20Pack%20-%20Organic%20Wooshes/Gentle%20Swish.wav",
+    "return.wav": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/main/public/sounds/Micro%20Pack%20-%20Organic%20Wooshes/Classic%20Swish%201.wav",
+    "panel.wav": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/main/public/sounds/Micro%20Pack%20-%20Organic%20Wooshes/Swish%204.wav",
+    "key1.wav": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/main/public/sounds/bb%20-%20Keyboard%20Sounds%20(Mar%202021)/Keyboard%20-%20Key%201.wav",
+    "key2.wav": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/main/public/sounds/bb%20-%20Keyboard%20Sounds%20(Mar%202021)/Keyboard%20-%20Key%202.wav",
+    "key3.wav": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/main/public/sounds/bb%20-%20Keyboard%20Sounds%20(Mar%202021)/Keyboard%20-%20Key%203.wav",
+    "key4.wav": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/main/public/sounds/bb%20-%20Keyboard%20Sounds%20(Mar%202021)/Keyboard%20-%20Key%204.wav"
+  }
+}

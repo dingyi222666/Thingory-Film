@@ -1,0 +1,66 @@
+{
+  "headphones": {
+    "page": "https://www.apple.com.cn/shop/buy-airpods/airpods-max-2",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-max-select-202409-orange_FV1?wid=1200&hei=1200&fmt=png-alpha"
+  },
+  "instax": {
+    "page": "https://instax.com/mini_12/en/",
+    "image": "https://www.instax.com/mini_12/assets/images/pic_mini12_GREEN_01.png"
+  },
+  "laptop": {
+    "page": "https://www.apple.com.cn/shop/buy-mac/macbook-air",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba13-skyblue-select-202503?wid=1200&hei=1200&fmt=png-alpha"
+  },
+  "pill": {
+    "page": "https://www.beatsbydre.com/speakers/beats-pill",
+    "image": "https://www.beatsbydre.com.cn/content/dam/beats/web/product/speakers/beats-pill/pdp/beats-pill-pdp-p07.png.large.2x.png"
+  },
+  "pad": {
+    "page": "https://www.apple.com.cn/newsroom/2024/10/apple-introduces-powerful-new-ipad-mini-built-for-apple-intelligence/",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-mini-select-wifi-purple-202410?wid=1200&hei=1200&fmt=png-alpha"
+  },
+  "phone": {
+    "page": "https://www.apple.com.cn/shop/buy-iphone/iphone-17",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-sage-202509?wid=1200&hei=1200&fmt=png-alpha"
+  },
+  "keyboard": {
+    "page": "https://www.logitech.com/en-us/shop/p/pebble-keys-2",
+    "image": "https://resource.logitech.com/content/dam/logitech/en/products/keyboards/pebble-keys-2-k380s/2026/gallery/tonal-rose/pebble-keys-k380s-2-tonal-rose-top-angle-gallery-1.png"
+  },
+  "gimbal": {
+    "page": "https://store.dji.com/product/osmo-pocket-3",
+    "image": "https://se-cdn.djiits.com/tpc/uploads/spu/cover/35d158a1f3d1a3a48ec4cf2220cfc426@ultra.png"
+  },
+  "mouse": {
+    "page": "https://www.logitech.com/en-us/products/mice/mx-master-3s.html",
+    "image": "https://resource.logitech.com/content/dam/logitech/en/products/mice/mx-master-3s/2025-update/mx-master-3s-bluetooth-edition-left-front-view-graphite-new-8.png"
+  },
+  "speaker": {
+    "page": "https://www.apple.com.cn/newsroom/2021/10/apple-introduces-homepod-mini-in-new-bold-and-expressive-colors/",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/homepod-mini-select-yellow-202110?wid=1200&hei=1200&fmt=png-alpha"
+  },
+  "drone": {
+    "page": "https://store.dji.com/product/dji-mini-4-pro",
+    "image": "https://se-cdn.djiits.com/tpc/uploads/spu/cover/4ea419b081f38056785ae8665d473190@ultra.png"
+  },
+  "earbuds": {
+    "page": "https://www.apple.com.cn/airpods-pro/",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-pro-3-hero-select-202509?wid=1200&hei=1200&fmt=png-alpha"
+  },
+  "pack": {
+    "page": "https://www.peakdesign.com/products/everyday-backpack",
+    "image": "https://cdn.shopify.com/s/files/1/2986/1172/files/everyday-backpack-black-20-1.jpg?width=1150"
+  },
+  "bottle": {
+    "page": "https://nalgene.com/product/32oz-wide-mouth-bottle/",
+    "image": "https://nalgene.com/wp-content/uploads/2024/01/32oz-WM-Periwinkle-Front-1.jpg"
+  },
+  "sling": {
+    "page": "https://www.peakdesign.com/products/everyday-sling",
+    "image": "https://cdn.shopify.com/s/files/1/2986/1172/files/everyday-sling-black-3-1.jpg?width=960"
+  },
+  "watch": {
+    "page": "https://www.apple.com.cn/shop/buy-watch/apple-watch-se",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-se-3-202609_GEO_CN?wid=1200&hei=1200&fmt=png-alpha"
+  }
+}

@@ -1,0 +1,40 @@
+# Keep recordings, audio, covers and exports local. Only ship brand resources.
+/assets/*
+!/assets/brand/
+*.mp4
+*.MP4
+*.m4v
+*.mov
+*.MOV
+*.mkv
+*.avi
+*.webm
+*.wav
+*.ogg
+*.flac
+*.mp3
+*.m4a
+*.aac
+*.apk
+*.aab
+*.zip
+
+# Capture workspace, virtual environments and build products
+/work/
+.venv/
+__pycache__/
+*.py[cod]
+.gradle/
+build/
+*.log
+.DS_Store
+.idea/
+
+# Local configuration and Android signing files
+.env
+.env.*
+local.properties
+*.keystore
+*.jks
+*.pem
+*.key

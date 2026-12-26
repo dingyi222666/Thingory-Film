@@ -1,0 +1,16 @@
+配乐｜《Scaling Up》— Ruskerdax（原曲剪辑）
+https://opengameart.org/content/scaling-up
+
+界面音效｜Kenney — Interface Sounds
+https://cc0-sounds.exi.software/collection/kenney_interfacesounds/
+
+按键与滑动音效｜Ben Burnes（@ben_burnes）— Keyboard Sounds、Smol Mechanisms、Micro Pack - Organic Wooshes
+https://ben-burnes.gumroad.com/
+
+以上配乐及音效均按 CC0 1.0 公开，音效取自 CC0 Sounds。
+https://creativecommons.org/publicdomain/zero/1.0/
+
+标题图标｜Google Material Symbols Rounded（Apache 2.0）
+标题字体｜苹方简体、DM Sans（SIL OFL 1.1）
+
+画面为物志 Android 操作实录，使用示例账本和模拟订单，AI 识别等待时间经剪辑。商品图片来自 Apple、Beats、Logitech、Fujifilm、Peak Design、DJI、Nalgene 官网及应用内搜图结果，图片与商标归各权利人所有。
